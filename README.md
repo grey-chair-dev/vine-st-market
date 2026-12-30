@@ -1,16 +1,26 @@
-# Vine St Market
+# Vine St Market (demo)
 
-Neighborhood market and café website for **Vine St Market** on Vine Street in Cincinnati's Over-the-Rhine.
+Website for a neighborhood market and café in Cincinnati’s Over-the-Rhine.
 
-## Run Locally
+<p align="center"><img src="docs/screenshot.png" width="760" alt="Home page of Vine St Market"></p>
 
-**Prerequisites:** Node.js
+## Run it
 
-1. Install dependencies: `npm install`
-2. Start dev server: `npm run dev`
+You need Node.js 18 or newer.
 
-## Contact (demo)
+```bash
+git clone https://github.com/grey-chair-dev/vine-st-market.git
+cd vine-st-market
+npm install
+npm run dev
+```
 
-- **Location:** 1427 Vine St, Cincinnati, OH 45202
-- **Phone:** (513) 555-0142
-- **Email:** hello@vinestmarket.com
+Open <http://localhost:3000>.
+
+`npm run build` writes the static site to `dist/`, and `npm run preview` serves that build.
+
+## What is in it
+
+One page: hero, menu, story and how to visit.
+
+Built with React, TypeScript and Vite.
